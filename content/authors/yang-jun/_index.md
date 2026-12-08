@@ -63,7 +63,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Research Fellows
+- Alumni
 ---
 
 Jun Yang is currently a Research Fellow at the National University of Singapore. He received the Ph.D. degree in mechanical engineering from Kunming University of Science and Technology, Kunming, China, in 2020. 

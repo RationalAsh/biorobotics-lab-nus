@@ -65,7 +65,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Research Fellows
+- Alumni
 ---
 
 Dr David Carmona-Moreno completed his Classes Préparatoires aux Grandes Écoles in 2013 at the Centre International de Valbonne to prepare the concours aux Grandes Écoles. Then, he continued his education at the Grande École:  École Nationale Supérieure d’Ingénieurs de Sud-Alsace (Groupe Institut National des Sciences Appliquées), where he graduated in 2016 with a Diploma in Computer Science Engineering (Diplôme d’Ingénieur contrôlé par l’État), which is equivalent to a Master Degree. He spent part of his Engineering studies at the Ecole Polytechnique Fédérale de Lausanne, where he completed and defended his Master's Thesis. 
